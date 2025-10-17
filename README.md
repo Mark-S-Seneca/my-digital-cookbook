@@ -1,2 +1,1 @@
-# my-digital-cookbook
-GitHub Integration - Push and Pull
+## Welcome to my cooking journey!
